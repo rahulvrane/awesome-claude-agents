@@ -105,6 +105,7 @@ The Claude Code agent ecosystem has exploded with hundreds of specialized sub-ag
 - **[Multi-Agent Orchestration System](https://www.reddit.com/r/ClaudeAI/comments/1l11fo2/how_i_built_a_multiagent_orchestration_system/)** - 4-agent VSCode terminal setup
 - **[49 Subagents Running 2.5 Hours](https://www.reddit.com/r/ClaudeAI/comments/1m8u4cx/wonderful_world_of_claude_code_subagents_running/)** - Large-scale orchestration demo
 - **[Tinybird Multi-Agent Analytics](https://www.tinybird.co/blog-posts/multi-agent-claude-code-tinybird-code)** - Real-world analytics integration
+- **[SpecStream](https://specstream.ai)** - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ## 🔧 Advanced Patterns & Workflows
 
