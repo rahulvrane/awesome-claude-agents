@@ -89,6 +89,7 @@ The Claude Code agent ecosystem has exploded with hundreds of specialized sub-ag
 - **Security**: Penetration testers, compliance auditors, crypto experts
 
 ### **Business & Marketing**
+- **[traxy](https://github.com/traxy-ai/traxy-plugin)** - AI GTM engine for B2B teams with Claude agent skills, CLI, and OAuth remote MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting MCP workflows, and automate LinkedIn and email outbound.
 - **Content**: Copywriters, blog authors, social media managers
 - **Sales**: Lead generators, email automators, CRM specialists
 - **Analytics**: Business analysts, growth hackers, conversion optimizers
