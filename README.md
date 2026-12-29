@@ -62,6 +62,7 @@ The Claude Code agent ecosystem has exploded with hundreds of specialized sub-ag
 | **[Mastering Claude Code: The Sub-agent Pattern](https://enting.org/mastering-claude-code-sub-agent/)** | Enting's Blog | Hidden features, prompt templates, practical benefits |
 | **[How I use Claude Code](https://bagerbach.com/blog/how-i-use-claude-code/)** | Christian B.B. Houmann | CLAUDE.md, commands, extended thinking, project-specific patterns |
 | **[Claude Code's Custom Agent Framework Changes Everything](https://dev.to/therealmrmumba/claude-codes-custom-agent-framework-changes-everything-4o4m)** | dev.to | Enterprise applications, security, parallel execution |
+| **[Alook — Claude Group Chat for Teams](https://alook.ai/claude-group-chat)** | Alook (Apache-2.0) | Shared team rooms where humans and local Claude Code agents collaborate across desktop, web, and mobile |
 
 ### **Video Tutorials**
 
